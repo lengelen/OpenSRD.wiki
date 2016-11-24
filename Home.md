@@ -1,1 +1,1 @@
-Welcome to the ThesisProject wiki!
+Welcome to the OpenSRD wiki!
