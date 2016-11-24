@@ -1,0 +1,5 @@
+#OpenSRD
+## Open source image-based water surface reconstruction
+## Shape from refractive distortion
+## in combination with a low parameter surface model
+This wiki explains a methodology to determine the 3D shape of the water surface based on images of one or multiple cameras. A known feature pattern is placed at the bottom of the tank. Due to refraction at the air-water interface, the imaged pattern as viewed by the cameras from above will be deformed compared to the physical pattern on the bottom of the tank. Because this deformation depends on the position and orientation of the air-water interface, this can be used to derive the surface topography. Due to the ill-posed nature of the refractive problem, additional information about the surface is required. A low parameter surface model is therefore chosen, based on the expected surface shape and derived from the physics of the studied phenomenon. This model is fitted in order to match the observed refractive distortion and describe the instantaneous surface shape. 
