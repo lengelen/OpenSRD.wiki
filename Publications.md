@@ -4,5 +4,7 @@
 3. Short abstract (Dutch):<br />
 [Reconstructie in ruimte en tijd van een dynamisch wateroppervlak: een innovatieve, op foto’s gebaseerde meettechniek](https://github.com/lengelen/ThesisProject/blob/master/S-Engelen.Lukas.pdf)
 4. Thesis by Morris (2004):<br />
+[N.  J.  W.  Morris.   Image-based  water  surface  reconstruction  with  refractive  stereo.   Master’s  thesis,  University
+of Toronto, 2004](http://www.dgp.toronto.edu/~nmorris/Water/thesis.pdf)
 5. Article by Morris & Kutulakos (2011):<br />
-[N. J. W. Morris and K. N. Kutulakos.  Dynamic refraction stereo. IEEE Transactions on Pattern Analysis and Ma- chine Intelligence , 33(8):1518–1531, 2011.](http://www.cs.toronto.edu/~kyros/pubs/11.pami.refraction.pdf)
+[N. J. W. Morris and K. N. Kutulakos.  Dynamic refraction stereo. IEEE Transactions on Pattern Analysis and Machine Intelligence , 33(8):1518–1531, 2011.](http://www.cs.toronto.edu/~kyros/pubs/11.pami.refraction.pdf)
